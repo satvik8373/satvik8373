@@ -1,51 +1,106 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FBC2EB,50:A6C1EE,100:C2FFD8&height=150&section=header&text=Satvik%20Patel&fontSize=42&fontColor=5B4B8A&animation=fadeIn&fontAlignY=42&desc=full%20stack%20developer&descAlignY=66&descSize=17" width="100%" alt="Satvik Patel" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Satvik%20Patel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Satvik Patel - Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=8B7BC7&center=true&vCenter=true&width=460&lines=react+native+%C2%B7+react.js+%C2%B7+node.js;building+mavrixfy;himmatnagar%2C+gujarat" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=React+Native+Developer;React.js+%26+Node.js+Developer;Building+Mavrixfy;Based+in+Himmatnagar%2C+Gujarat" alt="Typing introduction" />
 
 <br />
 
-<a href="https://www.linkedin.com/in/satvik-patel-823b6a341/"><img src="https://img.shields.io/badge/LinkedIn-A6C1EE?style=flat-square&logo=linkedin&logoColor=334155" alt="LinkedIn" /></a>
-<a href="https://satvik-portfolio-8373.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FBC2EB?style=flat-square&logo=vercel&logoColor=334155" alt="Portfolio" /></a>
-<a href="mailto:satvikpatel8373@gmail.com"><img src="https://img.shields.io/badge/Email-C2FFD8?style=flat-square&logo=gmail&logoColor=334155" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/satvik-patel-823b6a341/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://satvik-portfolio-8373.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:satvikpatel8373@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 </div>
 
-### about
+---
 
-Full stack developer building mobile and web products end to end.  
-Currently building **Mavrixfy**, live on the Play Store.  
-Based in Himmatnagar, Gujarat — open to interesting projects.
+## About Me
 
-### stack
+I am a **Full Stack Developer** from **Himmatnagar, Gujarat, India**, building mobile and web products end to end — from idea and design to backend, release, and iteration.
 
-<div align="center">
+- Currently building **Mavrixfy**, a social media app live on the Google Play Store
+- Focused on **React Native**, **React.js**, and **Node.js**
+- Interested in clean product experiences, scalable APIs, and AI-powered tools
+- Reach me at **satvikpatel8373@gmail.com**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,ts,js,mongodb,firebase,git&perline=8" alt="tech stack" />
+---
 
-</div>
-
-### projects
-
-|  |  |  |
-| :--- | :--- | :--- |
-| **Mavrixfy** | Social media app, live on Google Play | [Play Store](https://play.google.com/store/apps/details?id=com.mavrixfy.app) · [GitHub](https://github.com/satvik8373/Mavrixfy_App_code) |
-| **SubTrack AI** | AI subscription tracker | *in development* |
-| **BioLinks** | All your links, one page | [GitHub](https://github.com/satvik8373/BioLinks) |
+## Tech Stack
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=satvik8373&show_icons=true&theme=buefy&hide_border=true&hide_title=true" height="130" alt="github stats" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,js,ts,mongodb,firebase,html,css,git,github,vscode" alt="Tech stack icons" />
 
 <br /><br />
+
+<img src="https://img.shields.io/badge/React_Native-Mobile-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/React.js-Frontend-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+<img src="https://img.shields.io/badge/Node.js-Backend-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_APIs-Integration-2563EB?style=flat-square" alt="REST APIs" />
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **Mavrixfy** | Social media app built with React Native, published on the Google Play Store. | [![Play Store](https://img.shields.io/badge/Google_Play-Download-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.mavrixfy.app) [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/satvik8373/Mavrixfy_App_code) |
+| **SubTrack AI** | AI-powered subscription tracking app that helps users manage recurring payments and avoid unwanted charges. | ![Status](https://img.shields.io/badge/Status-In_Development-2563EB?style=flat-square) |
+| **BioLinks** | Link-in-bio tool to share all important links from a single page. | [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/satvik8373/BioLinks) |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=satvik8373&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=satvik8373&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satvik8373/satvik8373/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satvik8373/satvik8373/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/satvik8373/satvik8373/output/github-contribution-grid-snake.svg" width="85%" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/satvik8373/satvik8373/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C2FFD8,50:A6C1EE,100:FBC2EB&height=60&section=footer" width="100%" alt="footer" />
+</div>
+
+---
+
+## 3D Contributions
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's build something great together.**
+
+<a href="https://satvik-portfolio-8373.vercel.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/satvik-patel-823b6a341/">LinkedIn</a> ·
+<a href="mailto:satvikpatel8373@gmail.com">satvikpatel8373@gmail.com</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=90&section=footer" width="100%" alt="Footer" />
 
 </div>
