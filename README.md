@@ -1,52 +1,82 @@
-# Hi, I'm Satvik Patel 👋
+<div align="center">
 
-**Full Stack Developer** — React Native • React.js • Node.js
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Satvik%20Patel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Satvik Patel - Full Stack Developer" />
 
-📍 Himmatnagar, Gujarat, India
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=React+Native+Developer;React.js+%26+Node.js+Developer;Building+Mavrixfy;Based+in+Himmatnagar%2C+Gujarat" alt="Typing introduction" />
 
-I build mobile and web products end to end, from idea to release.
+<br />
 
-🌐 [Portfolio](https://satvik-portfolio-8373.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/satvik-patel-823b6a341/) · ✉️ [satvikpatel8373@gmail.com](mailto:satvikpatel8373@gmail.com)
+<a href="https://www.linkedin.com/in/satvik-patel-823b6a341/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://satvik-portfolio-8373.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:satvikpatel8373@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
----
-
-## 🚀 Featured Projects
-
-### Mavrixfy
-A social media app built with React Native, live on the Google Play Store.
-
-- 📱 [Get it on Google Play](https://play.google.com/store/apps/details?id=com.mavrixfy.app)
-- 💻 [GitHub Repository](https://github.com/satvik8373/Mavrixfy_App_code)
-
-### SubTrack AI
-AI-powered subscription tracking app that helps users manage recurring payments and avoid unwanted charges.
-
-### [BioLinks](https://github.com/satvik8373/BioLinks)
-A link-in-bio tool to share all your important links from a single page.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+I am a **Full Stack Developer** from **Himmatnagar, Gujarat, India**, building mobile and web products end to end — from idea and design to backend, release, and iteration.
 
-- **Mobile:** React Native, Expo
-- **Frontend:** React.js, JavaScript, TypeScript, HTML, CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Database & Services:** MongoDB, Firebase
+- Currently building **Mavrixfy**, a social media app live on the Google Play Store
+- Focused on **React Native**, **React.js**, and **Node.js**
+- Interested in clean product experiences, scalable APIs, and AI-powered tools
+- Reach me at **satvikpatel8373@gmail.com**
 
 ---
 
-## 📫 Connect With Me
+## Tech Stack
 
-- 🌐 Portfolio: https://satvik-portfolio-8373.vercel.app/
-- 💼 LinkedIn: https://www.linkedin.com/in/satvik-patel-823b6a341/
-- ✉️ Email: satvikpatel8373@gmail.com
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,js,ts,mongodb,firebase,html,css,git,github,vscode" alt="Tech stack icons" />
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/React_Native-Mobile-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/React.js-Frontend-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
+<img src="https://img.shields.io/badge/Node.js-Backend-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/REST_APIs-Integration-2563EB?style=flat-square" alt="REST APIs" />
+
+</div>
+
+---
+
+## Featured Projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **Mavrixfy** | Social media app built with React Native, published on the Google Play Store. | [![Play Store](https://img.shields.io/badge/Google_Play-Download-34A853?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.mavrixfy.app) [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/satvik8373/Mavrixfy_App_code) |
+| **SubTrack AI** | AI-powered subscription tracking app that helps users manage recurring payments and avoid unwanted charges. | ![Status](https://img.shields.io/badge/Status-In_Development-2563EB?style=flat-square) |
+| **BioLinks** | Link-in-bio tool to share all important links from a single page. | [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/satvik8373/BioLinks) |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=satvik8373&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=satvik8373&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Let's build something great together.**
+
+<a href="https://satvik-portfolio-8373.vercel.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/satvik-patel-823b6a341/">LinkedIn</a> ·
+<a href="mailto:satvikpatel8373@gmail.com">satvikpatel8373@gmail.com</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=90&section=footer" width="100%" alt="Footer" />
+
+</div>
